@@ -1,4 +1,4 @@
-FROM ghcr.io/7li8li/odd:latest
+FROM ghcr.io/realbestia1/easyproxy:latest
 
 ENV PORT=7860
 EXPOSE 7860
